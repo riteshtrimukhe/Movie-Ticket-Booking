@@ -1,0 +1,32 @@
+# Node
+node_modules/
+dist/
+
+# Vite env files
+.env
+.env.*
+!.env.example
+
+# Spring Boot
+target/
+*.log
+
+# Application configs with secrets
+application.yml
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keys & certificates
+*.pem
+*.key
+*.p12
+
+# Database dumps
+*.sql
